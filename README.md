@@ -6,6 +6,18 @@ My work spans account targeting, experimentation, forecasting and healthcare ana
 
 ## Featured projects
 
+### Marketing measurement and experimentation
+
+Three runnable Python studies connect statistical methods to business decisions. Each includes a specification committed before the full run, synthetic data generation, tests, hosted checks, archived results and documented failure cases.
+
+| Project | Decision and methods | Executed study |
+|---|---|---|
+| [Marketing Mix Lab](https://github.com/ZaighamKhan1991/marketing-mix-lab) | Adstock, saturation, chronological validation and constrained channel budgets | 500 synthetic worlds; allocation failures under collinearity and response drift |
+| [A/B Testing Lab](https://github.com/ZaighamKhan1991/ab-testing-lab) | Power planning, CUPED, sample-ratio checks and optional stopping | 4,000 synthetic experiments; calibration, power and logging-bias diagnostics |
+| [Causal AI Lab](https://github.com/ZaighamKhan1991/causal-ai-lab) | Difference-in-differences, unit-level inference, event studies and sensitivity | 4,000 synthetic rollouts; parallel-trend violations, hidden shocks and anticipation |
+
+These independent implementations were developed with Codex assistance. Results describe the simulated settings and do not establish real-business impact or sole manual authorship.
+
 ### [Enterprise Growth AI](https://github.com/ZaighamKhan1991/enterprise-growth-ai)
 
 A reproducible Python experiment for deciding which accounts should receive adoption support under a fixed budget. It compares learned targeting with random, spend-based and oracle baselines across 400 synthetic worlds, including null effects, drift and incomplete uptake.
