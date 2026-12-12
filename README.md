@@ -1,0 +1,30 @@
+# Zaigham Ali Khan
+
+Data science leader focused on commercial decisions, measurement and technical team development.
+
+My work spans account targeting, experimentation, forecasting and healthcare analytics. I lead strategy, roadmaps, resource planning and delivery, helping teams turn analytical work into decisions that business leaders can use.
+
+## Featured project
+
+### [Privacy Map](https://github.com/ZaighamKhan1991/privacy-map)
+
+A TypeScript, React and Expo Web application for exploring public company privacy records and reviewing locally imported contact signals.
+
+The project separates public facts, fictional demonstrations and uncertain inferences. It includes explicit import confirmation, consent-scoped persistence, runtime schema validation, and unit and browser test suites.
+
+The mail classifier uses conservative rules. Its documented synthetic evaluation exposes a substantial recall tradeoff; it should not be presented as a validated ML model or a measure of real-world accuracy.
+
+- [Source and setup](https://github.com/ZaighamKhan1991/privacy-map)
+- [Classifier evaluation and limitations](https://github.com/ZaighamKhan1991/privacy-map/blob/main/docs/CLASSIFIER_V2.md)
+- [Architecture and data boundaries](https://github.com/ZaighamKhan1991/privacy-map/blob/main/SECURITY.md)
+
+## Research
+
+- First author, [Obsolescence rate of sectors in patents filed in USPTO](https://doi.org/10.1016/j.wpi.2023.102210), *World Patent Information*, 2023.
+- Coauthor, [Convalescent plasma – An insight into a novel treatment of covid-19 ICU patients](https://doi.org/10.1016/j.transci.2022.103497), *Transfusion and Apheresis Science*, 2022.
+
+## Current interests
+
+Incremental impact measurement, enterprise AI adoption, reproducible evaluation, and the tradeoffs between predictive accuracy and useful business decisions.
+
+[LinkedIn](https://www.linkedin.com/in/zaigham-ali-khan/)
