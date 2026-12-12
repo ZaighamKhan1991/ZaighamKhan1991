@@ -8,13 +8,11 @@ My work spans account targeting, experimentation, forecasting and healthcare ana
 
 ### Marketing measurement and experimentation
 
-Three runnable Python studies connect statistical methods to business decisions. Each includes a specification committed before the full run, synthetic data generation, tests, hosted checks, archived results and documented failure cases.
+Three reproducible Python studies with synthetic data, evaluation plans committed before the full run, tests, hosted checks and archived results.
 
-| Project | Decision and methods | Executed study |
-|---|---|---|
-| [Marketing Mix Lab](https://github.com/ZaighamKhan1991/marketing-mix-lab) | Adstock, saturation, chronological validation and constrained channel budgets | 500 synthetic worlds; allocation failures under collinearity and response drift |
-| [A/B Testing Lab](https://github.com/ZaighamKhan1991/ab-testing-lab) | Power planning, CUPED, sample-ratio checks and optional stopping | 4,000 synthetic experiments; calibration, power and logging-bias diagnostics |
-| [Causal AI Lab](https://github.com/ZaighamKhan1991/causal-ai-lab) | Difference-in-differences, unit-level inference, event studies and sensitivity | 4,000 synthetic rollouts; parallel-trend violations, hidden shocks and anticipation |
+- **[Marketing Mix Lab](https://github.com/ZaighamKhan1991/marketing-mix-lab):** adstock, saturation, chronological validation and constrained channel budgets. 500 synthetic worlds expose allocation failures under collinearity and response drift.
+- **[A/B Testing Lab](https://github.com/ZaighamKhan1991/ab-testing-lab):** power planning, CUPED, sample-ratio checks and optional stopping. 4,000 synthetic experiments measure calibration, power and logging bias.
+- **[Causal AI Lab](https://github.com/ZaighamKhan1991/causal-ai-lab):** difference-in-differences, unit-level inference, event studies and sensitivity. 4,000 synthetic rollouts test trend violations, hidden shocks and anticipation.
 
 These independent implementations were developed with Codex assistance. Results describe the simulated settings and do not establish real-business impact or sole manual authorship.
 
