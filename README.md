@@ -4,7 +4,13 @@ Data science leader focused on commercial decisions, measurement and technical t
 
 My work spans account targeting, experimentation, forecasting and healthcare analytics. I lead strategy, roadmaps, resource planning and delivery, helping teams turn analytical work into decisions that business leaders can use.
 
-## Featured project
+## Featured projects
+
+### [Enterprise Growth AI](https://github.com/ZaighamKhan1991/enterprise-growth-ai)
+
+A reproducible Python experiment for deciding which accounts should receive adoption support under a fixed budget. It compares learned targeting with random, spend-based and oracle baselines across 400 synthetic worlds, including null effects, drift and incomplete uptake.
+
+The [recorded results](https://github.com/ZaighamKhan1991/enterprise-growth-ai/blob/main/docs/RESULTS.md) include failure cases. This is an AI-assisted simulation study, not a claim of realized business ROI.
 
 ### [Privacy Map](https://github.com/ZaighamKhan1991/privacy-map)
 
